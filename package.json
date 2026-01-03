@@ -35,5 +35,13 @@
   "main": "eslint.config.js",
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srijaroychowdhury24-cloud/NotesVault.git"
+  },
+  "bugs": {
+    "url": "https://github.com/srijaroychowdhury24-cloud/NotesVault/issues"
+  },
+  "homepage": "https://github.com/srijaroychowdhury24-cloud/NotesVault#readme"
 }
